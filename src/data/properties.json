@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "Serena Hotel Kigali",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 120,
+    "rating": 4.8,
+    "reviews": 1240,
+    "type": "Hotels",
+    "amenities": ["Free WiFi", "Pool", "Breakfast included", "Spa", "Gym"],
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+    ],
+    "description": "A luxury hotel in the heart of Kigali with stunning city views, world-class amenities and exceptional service.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 120 },
+      { "name": "Deluxe Room", "capacity": 2, "price": 180 },
+      { "name": "Suite", "capacity": 4, "price": 320 }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Musanze Caves Resort",
+    "location": "Musanze, Rwanda",
+    "pricePerNight": 95,
+    "rating": 4.6,
+    "reviews": 870,
+    "type": "Resorts",
+    "amenities": ["Free WiFi", "Restaurant", "Parking", "Garden"],
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800",
+      "https://images.unsplash.com/photo-1561501900-3701fa6a0864?w=800"
+    ],
+    "description": "Nestled near the volcanic mountains, this resort offers breathtaking views and gorilla trekking packages.",
+    "roomTypes": [
+      { "name": "Forest Cabin", "capacity": 2, "price": 95 },
+      { "name": "Mountain Suite", "capacity": 3, "price": 150 }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Lake Kivu Apartments",
+    "location": "Gisenyi, Rwanda",
+    "pricePerNight": 65,
+    "rating": 4.4,
+    "reviews": 530,
+    "type": "Apartments",
+    "amenities": ["Free WiFi", "Kitchen", "Lake View", "Parking"],
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800"
+    ],
+    "description": "Self-contained apartments with a full kitchen and stunning views over Lake Kivu — perfect for long stays.",
+    "roomTypes": [
+      { "name": "Studio", "capacity": 2, "price": 65 },
+      { "name": "1-Bedroom Apt", "capacity": 3, "price": 90 }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Kigali Heights Villa",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 250,
+    "rating": 4.9,
+    "reviews": 320,
+    "type": "Villas",
+    "amenities": ["Free WiFi", "Private Pool", "Chef", "Garden", "Security"],
+    "images": [
+      "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=800",
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800"
+    ],
+    "description": "An exclusive 4-bedroom villa in Kigali with a private pool, personal chef and concierge service.",
+    "roomTypes": [
+      { "name": "Entire Villa", "capacity": 8, "price": 250 }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Rubavu Beach Hotel",
+    "location": "Rubavu, Rwanda",
+    "pricePerNight": 80,
+    "rating": 4.3,
+    "reviews": 640,
+    "type": "Hotels",
+    "amenities": ["Free WiFi", "Beach Access", "Bar", "Restaurant"],
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800"
+    ],
+    "description": "A relaxed beach hotel on the shores of Lake Kivu with direct beach access and evening sundowner cruises.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 80 },
+      { "name": "Lake View Room", "capacity": 2, "price": 110 }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Nyungwe Forest Lodge",
+    "location": "Nyungwe, Rwanda",
+    "pricePerNight": 175,
+    "rating": 4.7,
+    "reviews": 410,
+    "type": "Resorts",
+    "amenities": ["Free WiFi", "Spa", "Guided Tours", "Restaurant", "Pool"],
+    "images": [
+      "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800",
+      "https://images.unsplash.com/photo-1600011689032-8b628b8a8747?w=800",
+      "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800"
+    ],
+    "description": "An eco-luxury lodge on the canopy of Africa's oldest rainforest — ideal for nature lovers and chimpanzee tracking.",
+    "roomTypes": [
+      { "name": "Forest Room", "capacity": 2, "price": 175 },
+      { "name": "Canopy Suite", "capacity": 2, "price": 260 }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Downtown Kigali Flats",
+    "location": "Kigali, Rwanda",
+    "pricePerNight": 55,
+    "rating": 4.2,
+    "reviews": 980,
+    "type": "Apartments",
+    "amenities": ["Free WiFi", "Kitchen", "Gym", "Rooftop Terrace"],
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800",
+      "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800"
+    ],
+    "description": "Modern city apartments a short walk from Kigali Convention Centre — great for business travelers.",
+    "roomTypes": [
+      { "name": "Studio", "capacity": 1, "price": 55 },
+      { "name": "2-Bedroom Apt", "capacity": 4, "price": 95 }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Akagera Safari Camp",
+    "location": "Akagera, Rwanda",
+    "pricePerNight": 200,
+    "rating": 4.8,
+    "reviews": 290,
+    "type": "Resorts",
+    "amenities": ["Game Drives", "Full Board", "Pool", "Free WiFi"],
+    "images": [
+      "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800",
+      "https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=800",
+      "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800"
+    ],
+    "description": "A tented safari camp inside Akagera National Park — wake up to hippos, elephants and breathtaking sunrises.",
+    "roomTypes": [
+      { "name": "Luxury Tent", "capacity": 2, "price": 200 },
+      { "name": "Family Tent", "capacity": 4, "price": 350 }
+    ]
+  }
+]
